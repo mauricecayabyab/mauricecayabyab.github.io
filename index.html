@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Maurice Cayabyab — Portfolio</title>
+  <meta name="description" content="Portfolio of Maurice Cayabyab — student, developer, learner." />
+
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --muted:#98a0b3; --accent:#3b82f6; --glass: rgba(255,255,255,0.03);
+      --radius:14px; font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,#071029 0%, #081226 100%);color:#e6eef8}
+    a{color:var(--accent);text-decoration:none}
+    .container{max-width:980px;margin:36px auto;padding:28px}
+
+    header{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}
+    .brand{display:flex;gap:14px;align-items:center}
+    .avatar{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#6ee7b7);display:flex;align-items:center;justify-content:center;font-weight:700;color:#071029}
+    h1{font-size:20px;margin:0}
+    p.lead{margin:4px 0 0;color:var(--muted)}
+
+    nav{display:flex;gap:12px}
+    nav a{padding:8px 12px;border-radius:10px;background:transparent;color:var(--muted);font-size:14px}
+    nav a.primary{background:var(--glass);color:#e6eef8}
+
+    main{display:grid;grid-template-columns:1fr 340px;gap:20px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:var(--radius);padding:18px}
+
+    .about h2,.education h2,.projects h2,.contact h2{margin-top:0}
+    .about p{line-height:1.5;color:var(--muted)}
+
+    .education ul{list-style:none;padding:0;margin:0}
+    .education li{padding:12px 0;border-bottom:1px dashed rgba(255,255,255,0.03)}
+    .education .time{display:block;color:var(--muted);font-size:13px}
+
+    .projects .grid{display:grid;grid-template-columns:1fr;gap:12px}
+    .proj{padding:12px;border-radius:10px;background:rgba(255,255,255,0.02)}
+    .proj h3{margin:0 0 6px}
+    .proj p{margin:0;color:var(--muted);font-size:14px}
+
+    aside .contact-card{position:sticky;top:24px}
+    .contact .row{display:flex;gap:8px;align-items:center}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--accent);color:#071029;font-weight:600}
+    .muted{color:var(--muted)}
+
+    footer{text-align:center;margin-top:28px;color:var(--muted);font-size:13px}
+
+    /* responsive */
+    @media(max-width:900px){main{grid-template-columns:1fr}aside{order:2}header{flex-direction:column;align-items:flex-start;gap:12px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="avatar">MC</div>
+        <div>
+          <h1>Maurice Cayabyab</h1>
+          <p class="lead">Student • Aspiring developer • La Consolacion University Philippines</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact" class="primary">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <div class="card about" id="about">
+          <h2>About</h2>
+          <p>Hi — I’m Maurice. I’m finishing college at <strong>La Consolacion University Philippines</strong> (2021–2025). I enjoy building small web projects, learning full‑stack development, and exploring tools that make everyday workflows faster. This portfolio highlights my education and a few projects. Scroll down to see details and contact me.</p>
+        </div>
+
+        <div class="card education" style="margin-top:16px">
+          <h2>Education</h2>
+          <ul>
+            <li>
+              <strong>La Consolacion University Philippines</strong>
+              <span class="time">College — 2021 &ndash; 2025</span>
+              <div class="muted">Relevant coursework: Web Development, Databases, Programming Fundamentals</div>
+            </li>
+            <li>
+              <strong>Colegio de Calumpit</strong>
+              <span class="time">Senior High School — 2018 &ndash; 2020</span>
+              <div class="muted">Track: Academic</div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="card projects" id="projects" style="margin-top:16px">
+          <h2>Projects</h2>
+          <div class="grid">
+            <article class="proj">
+              <h3>Personal Portfolio (this site)</h3>
+              <p>A clean, responsive single-page portfolio built with semantic HTML, modern CSS, and a tiny bit of JavaScript. Demonstrates layout, accessibility, and deployability via GitHub Pages.</p>
+            </article>
+
+            <article class="proj">
+              <h3>Sample To-Do App</h3>
+              <p>A small web app for tracking tasks. Uses localStorage for persistence and demonstrates DOM manipulation and event handling.</p>
+            </article>
+
+            <article class="proj">
+              <h3>College Group Project</h3>
+              <p>A collaborative project for a class assignment — includes basic database integration and REST endpoints (Node/Express example).</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <aside>
+        <div class="card contact-card contact" id="contact">
+          <h2>Contact</h2>
+          <p class="muted">I’m open to collaboration, internships, and feedback. Reach out!</p>
+          <div style="margin:12px 0">
+            <div class="row"><strong>Email:</strong><span class="muted">&nbsp;maurice.cayabyab@email.lcup.edu.ph</span></div>
+            <div class="row" style="margin-top:8px"><strong>Location:</strong><span class="muted">&nbsp;Luzon, Philippines</span></div>
+          </div>
+          <a class="btn" href="mailto:maurice.cayabyab@email.lcup.edu.ph">Email me</a>
+
+          <hr style="margin:14px 0;border:none;border-top:1px solid rgba(255,255,255,0.03)">
+          <div>
+            <strong>Quick links</strong>
+            <div style="margin-top:8px">
+              <a href="#projects">Projects</a> · <a href="https://github.com/your-username" target="_blank">GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h3>Skills</h3>
+          <p class="muted">HTML · CSS · JavaScript · Git · GitHub · Basic Node.js · SQL basics</p>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      Built with ❤️ • <span class="muted">Maurice Cayabyab — 2025</span>
+    </footer>
+  </div>
+
+  <script>
+    // small JS: smooth scroll for anchors
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',e=>{
+        e.preventDefault();
+        const t = document.querySelector(a.getAttribute('href'));
+        if(t) t.scrollIntoView({behavior:'smooth',block:'start'});
+      })
+    })
+  </script>
+</body>
+</html>
